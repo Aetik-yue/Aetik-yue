@@ -7,7 +7,7 @@
 热衷于游戏开发工作流、跨平台应用与自动化工具构建。
 
 [![GitHub](https://img.shields.io/badge/GitHub-Aetik--yue-181717?style=flat-square&logo=github)](https://github.com/Aetik-yue)
-[![Email](https://img.shields.io/badge/Email-your.email@example.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yanhaoruiruihaoyan@163.com)
+[![Email](https://img.shields.io/badge/yanhaoruiruihaoyan@163.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yanhaoruiruihaoyan@163.com)
 <!-- 如需添加博客或社交媒体，可按上述格式继续补充 -->
 
 </div>
@@ -39,7 +39,7 @@
 | :--- | :--- | :--- |
 | **[GodotMaster](https://github.com/Aetik-yue/GodotMaster)** | 面向 Godot 游戏开发全生命周期的 AI 辅助工作流与插件工具 | `TypeScript` `Godot` |
 | **[hormone](https://github.com/Aetik-yue/hormone)** | 跨平台移动应用项目（可替换为具体核心功能简介） | `Dart` `Flutter` |
-| **[CGU_Study_Material](https://github.com/Aetik-yue/CGU_Study_Material)** | 计算机专业课程学习资料与复习笔记整理 | `HTML` `Docs` |
+| **[CQU_Study_Material](https://github.com/Aetik-yue/CGU_Study_Material)** | 计算机专业课程学习资料与复习笔记整理 | `HTML` `Docs` |
 | **[Vitamin](https://github.com/Aetik-yue/Vitamin)** | （补充一句该项目解决的问题或核心特性） | `Kotlin` |
 
 ---
