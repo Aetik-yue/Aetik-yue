@@ -37,9 +37,9 @@
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
-| **[GodotMaster](https://github.com/Aetik-yue/GodotMaster)** | 面向 Godot 游戏开发全生命周期的 AI 辅助工作流与插件工具 | `TypeScript` `Godot` |
+| **[GodoMaster](https://github.com/Aetik-yue/GodoMaster)** | 面向 Godot 游戏开发全生命周期的 AI 辅助工作流与插件工具 | `TypeScript` `Godot` |
 | **[hormone](https://github.com/Aetik-yue/hormone)** | 跨平台移动应用项目（可替换为具体核心功能简介） | `Dart` `Flutter` |
-| **[CQU_Study_Material](https://github.com/Aetik-yue/CGU_Study_Material)** | 计算机专业课程学习资料与复习笔记整理 | `HTML` `Docs` |
+| **[CQU_Study_Material](https://github.com/Aetik-yue/CQU_Study_Material)** | 计算机专业课程学习资料与复习笔记整理 | `HTML` `Docs` |
 | **[Vitamin](https://github.com/Aetik-yue/Vitamin)** | （补充一句该项目解决的问题或核心特性） | `Kotlin` |
 
 ---
