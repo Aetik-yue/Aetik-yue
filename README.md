@@ -2,13 +2,12 @@
 
 # Hi there, I'm Aetik 👋
 
-**Full-Stack & Game Dev Enthusiast | AI Workflow Explorer**
+**Full-Stack & Game Dev Enthusiast | Open-Source Builder | AI Workflow Explorer**
 
-热衷于游戏开发工作流、跨平台应用与自动化工具构建。
+热衷于将想法做成真正可用的工具，关注游戏开发、实时音视频与网络通信、跨平台应用及 AI 辅助开发。
 
 [![GitHub](https://img.shields.io/badge/GitHub-Aetik--yue-181717?style=flat-square&logo=github)](https://github.com/Aetik-yue)
 [![Email](https://img.shields.io/badge/yanhaoruiruihaoyan@163.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yanhaoruiruihaoyan@163.com)
-<!-- 如需添加博客或社交媒体，可按上述格式继续补充 -->
 
 </div>
 
@@ -18,6 +17,7 @@
 
 **Languages**
 
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
@@ -27,6 +27,8 @@
 
 **Frameworks & Tools**
 
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Godot Engine](https://img.shields.io/badge/Godot_Engine-478CBF?style=flat-square&logo=godot-engine&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -37,10 +39,10 @@
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
-| **[GodoMaster](https://github.com/Aetik-yue/GodoMaster)** | 面向 Godot 游戏开发全生命周期的 AI 辅助工作流与插件工具 | `TypeScript` `Godot` |
-| **[hormone](https://github.com/Aetik-yue/hormone)** | 跨平台移动应用项目（可替换为具体核心功能简介） | `Dart` `Flutter` |
-| **[CQU_Study_Material](https://github.com/Aetik-yue/CQU_Study_Material)** | 计算机专业课程学习资料与复习笔记整理 | `HTML` `Docs` |
-| **[Vitamin](https://github.com/Aetik-yue/Vitamin)** | （补充一句该项目解决的问题或核心特性） | `Kotlin` |
+| **[GodoMaster](https://github.com/Aetik-yue/GodoMaster)** | 面向独立游戏全生命周期的 AI 开发技能包与 MCP 工具，支持 Godot 开发、编辑器集成和验收规划。 | `TypeScript` `Godot` `MCP` |
+| **[Remoaster](https://github.com/Aetik-yue/remoaster)** | Windows 远程同乐工具，支持低延迟 P2P 音视频串流、GPU 硬编硬解和远程手柄输入。 | `Rust` `Tauri` `React` |
+| **[Hormone](https://github.com/Aetik-yue/hormone)** | 轻量 Android 大学课表应用，支持教务课表导入、课前提醒、多学期管理和桌面小组件。 | `Dart` `Flutter` `SQLite` |
+| **[CQU_Study_Material](https://github.com/Aetik-yue/CQU_Study_Material)** | 重庆大学计算机课程资料、复习笔记与学习资源的开源整理，方便同学查阅和贡献。 | `HTML` `Docs` |
 
 ---
 
